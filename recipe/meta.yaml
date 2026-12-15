@@ -3,7 +3,7 @@
 
 package:
   name: r-keyring
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fba2451fc8cd4494fc0025264b67be49a58e020e01c65e5d5d2c43f84f53ce84
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
